@@ -1,13 +1,13 @@
 {
-	"name": "Rocket.Chat Gitpod",
+	"name": "Rocket.Chat Ubuntu",
 	"build": {
-        "context": "..",
-        "dockerfile": "./Dockerfile"
-    },
+		"context": "..",
+		"dockerfile": "./Dockerfile"
+	},
 	"features": {
-        "ghcr.io/devcontainers/features/docker-in-docker:2": {}
-    },
-	"forwardPorts": [3000],
+		"ghcr.io/devcontainers/features/docker-in-docker:2": {}
+	},
+	"forwardPorts":,
 	"customizations": {
 		"vscode": {
 			"extensions": [
